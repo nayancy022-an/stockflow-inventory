@@ -1,0 +1,34 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+client/dist/
+
+# env & secrets
+.env
+.env.local
+*.local
+
+# logs
+*.log
+npm-debug.log*
+
+# editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# prisma local
+server/prisma/*.db
+
+# TS build info
+*.tsbuildinfo
+
+# protect all environment files
+**/.env*
+!**/.env.example
+
+# secrets and credentials
+*.pem
+*.key
